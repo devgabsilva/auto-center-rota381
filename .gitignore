@@ -1,0 +1,13 @@
+# Dados gerados em tempo de execucao
+*.csv
+
+# IntelliJ IDEA
+.idea/
+out/
+*.iml
+
+# Compilados
+*.class
+
+# Claude Code (configuracao local)
+.claude/
