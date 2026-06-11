@@ -10,7 +10,7 @@ gerenciais e persistencia em arquivos CSV.
 
 ## Integrantes
 - Gabriel Silva Machado
-- Matheus Biagioni
+- Matheus Zanin
 - Luiz Gustavo Silva Nogueira
 
 ## Como Executar
